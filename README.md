@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Ajay Rahangdale 👋
 
-<!--
-**rahangdaleajay55-lab/rahangdaleajay55-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Scientist | Machine Learning | Generative AI
 
-Here are some ideas to get you started:
+🎓 B.tech CSE Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Learning Data Science, AI & Machine Learning
+- 🌱 Exploring Python, SQL, Pandas, NumPy and Generative AI
+- 🤖 Interested in LLMs, RAG and AI Applications
+- 💻 Building real-world projects
+- 📍 Nagpur, Maharashtra, India
+
+### 🛠️ Technical Skills
+
+- Python
+- SQL
+- Pandas & NumPy
+- Machine Learning
+- Generative AI
+- Git & GitHub
+
+### 🚀 My Projects
+
+- AI Chatbot using OpenAI API
+- RAG-Based PDF Question Answering System
+- House Price Prediction using Machine Learning
+- Nagpur Street Food Guide
+
+### 🔗 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/ajay-rahangdale-437825360)
+
+---
+⭐ Thanks for visiting my profile!
